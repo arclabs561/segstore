@@ -19,7 +19,7 @@ crc32fast = "1"
 durability = "0.10"
 fs4 = "0.13"
 # Keep postcard compatible with the Rust 1.80 library MSRV.
-postcard = { version = ">=1.0, <1.2", default-features = false }
+postcard = { version = ">=1.0, <1.3", default-features = false }
 serde = { version = "1", features = ["derive"] }
 
 [features]
